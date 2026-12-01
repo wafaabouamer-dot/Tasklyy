@@ -1,0 +1,13 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+body{margin:0;font-family:'Plus Jakarta Sans',system-ui,sans-serif;color:#17152C;background:#FAF9FF}
+.bg-app{background:radial-gradient(60% 70% at 95% 70%,#E2D7FF 0,transparent 70%),radial-gradient(50% 50% at 60% 110%,#DDD0FF 0,transparent 70%),#FAF9FF;background-attachment:fixed}
+.glass{background:rgba(255,255,255,.72);backdrop-filter:blur(18px);border:1px solid rgba(255,255,255,.9);border-radius:24px;box-shadow:0 24px 60px rgba(91,46,214,.14)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:0 22px;border-radius:14px;font-weight:600;font-size:15px;cursor:pointer;border:0;transition:filter .15s,transform .15s}
+.btn:hover{filter:brightness(1.06)}.btn:active{transform:scale(.98)}
+.btn-primary{background:linear-gradient(135deg,#7545F5,#5B2ED6);color:#fff;box-shadow:0 12px 28px rgba(117,69,245,.3)}
+.btn-ghost{background:#fff;color:#5B2ED6;box-shadow:inset 0 0 0 1.5px #D9CDFB}
+.field{min-height:44px;border-radius:14px;border:1.5px solid #D9CDFB;padding:0 14px;font:500 14px 'Plus Jakarta Sans',sans-serif;background:#fff;box-sizing:border-box;width:100%;color:#17152C}
+:focus-visible{outline:3px solid #7545F5;outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
